@@ -95,7 +95,8 @@
     "20261216",
     "20261217",
     "20261218",
-    "20261221"
+    "20261221",
+    "20261222"
   ],
   "board_months": [
     "202607",
@@ -1972,6 +1973,25 @@
       "건강관리관련주": 1,
       "금속관련주": 1,
       "통신기기관련주": 1
+    },
+    "20261222": {
+      "전력기기관련주": 1,
+      "통신장비관련주": 3,
+      "IT서비스관련주": 3,
+      "디스플레이관련주": 1,
+      "운송장비관련주": 1,
+      "제약바이오관련주": 7,
+      "우주항공관련주": 2,
+      "음식료관련주": 1,
+      "반도체관련주": 1,
+      "건자재관련주": 1,
+      "의료기기관련주": 1,
+      "기계관련주": 2,
+      "화학관련주": 1,
+      "철강관련주": 1,
+      "자동차부품관련주": 1,
+      "유통관련주": 1,
+      "농심그룹주": 1
     }
   },
   "theme_trend": {
@@ -3388,6 +3408,21 @@
       "통신장비관련주": 2,
       "방산관련주": 1,
       "양자암호관련주": 1
+    },
+    "20261222": {
+      "신규상장주": 1,
+      "우주항공관련주": 5,
+      "개별 등락": 3,
+      "스마트글래스관련주": 3,
+      "양자보안관련주": 2,
+      "제약바이오관련주": 7,
+      "희토류관련주": 1,
+      "로봇관련주": 2,
+      "유리기판관련주": 1,
+      "원전관련주": 1,
+      "유통관련주": 1,
+      "의료AI관련주": 1,
+      "음식료관련주": 1
     }
   },
   "cap_bucket_trend": {
@@ -3951,6 +3986,12 @@
       "1천억 미만": 14,
       "5천억~1조": 2,
       "1조 이상": 1
+    },
+    "20261222": {
+      "1천억~5천억": 14,
+      "1천억 미만": 10,
+      "1조 이상": 2,
+      "5천억~1조": 3
     }
   },
   "cap_bucket_labels": [
@@ -3962,15 +4003,15 @@
   "theme_frequency": [
     {
       "theme": "개별 등락",
-      "count": 648
+      "count": 651
     },
     {
       "theme": "제약바이오관련주",
-      "count": 274
+      "count": 281
     },
     {
       "theme": "로봇관련주",
-      "count": 202
+      "count": 204
     },
     {
       "theme": "반도체소부장관련주",
@@ -3993,6 +4034,10 @@
       "count": 53
     },
     {
+      "theme": "우주항공관련주",
+      "count": 51
+    },
+    {
       "theme": "데이터센터관련주",
       "count": 49
     },
@@ -4001,15 +4046,11 @@
       "count": 48
     },
     {
-      "theme": "우주항공관련주",
-      "count": 46
+      "theme": "양자보안관련주",
+      "count": 44
     },
     {
       "theme": "미디어관련주",
-      "count": 42
-    },
-    {
-      "theme": "양자보안관련주",
       "count": 42
     },
     {
@@ -4030,7 +4071,7 @@
     },
     {
       "theme": "의료AI관련주",
-      "count": 34
+      "count": 35
     },
     {
       "theme": "전력기기관련주",
@@ -4038,11 +4079,11 @@
     },
     {
       "theme": "신규상장주",
-      "count": 26
+      "count": 27
     },
     {
       "theme": "원전관련주",
-      "count": 25
+      "count": 26
     },
     {
       "theme": "IT서비스관련주",
@@ -4077,90 +4118,66 @@
       "count": 18
     },
     {
-      "theme": "폴더블폰관련주",
-      "count": 16
+      "theme": "유리기판관련주",
+      "count": 17
     }
   ],
   "momentum_ranking": [
     {
-      "name": "삼미금속",
-      "current_streak": 2,
-      "max_streak": 2,
-      "sector": "금속관련주",
-      "theme": "방산관련주",
-      "market_cap": 230000000000
-    },
-    {
-      "name": "지니너스",
-      "current_streak": 2,
-      "max_streak": 2,
-      "sector": "의료AI관련주",
-      "theme": "의료AI관련주",
-      "market_cap": 110000000000
-    },
-    {
-      "name": "큐리오시스",
-      "current_streak": 2,
-      "max_streak": 2,
-      "sector": "의료기기관련주",
-      "theme": "의료기기관련주",
-      "market_cap": 400000000000
-    },
-    {
       "name": "엠비디",
-      "current_streak": 2,
-      "max_streak": 2,
+      "current_streak": 3,
+      "max_streak": 3,
       "sector": "의료기기관련주",
       "theme": "제약바이오관련주",
-      "market_cap": 80000000000
+      "market_cap": 90000000000
     },
     {
       "name": "아이엠비디엑스",
-      "current_streak": 2,
-      "max_streak": 2,
+      "current_streak": 3,
+      "max_streak": 3,
       "sector": "제약바이오관련주",
       "theme": "제약바이오관련주",
-      "market_cap": 50000000000
-    },
-    {
-      "name": "자람테크놀로지",
-      "current_streak": 2,
-      "max_streak": 2,
-      "sector": "반도체관련주",
-      "theme": "통신장비관련주",
-      "market_cap": 100000000000
-    },
-    {
-      "name": "윈팩",
-      "current_streak": 1,
-      "max_streak": 2,
-      "sector": "반도체관련주",
-      "theme": "반도체소부장관련주",
       "market_cap": 60000000000
-    },
-    {
-      "name": "큐리옥스바이오시스템즈",
-      "current_streak": 1,
-      "max_streak": 2,
-      "sector": "건강관리관련주",
-      "theme": "의료기기관련주",
-      "market_cap": 960000000000
     },
     {
       "name": "소마젠",
-      "current_streak": 1,
+      "current_streak": 2,
       "max_streak": 2,
       "sector": "제약바이오관련주",
       "theme": "제약바이오관련주",
+      "market_cap": 70000000000
+    },
+    {
+      "name": "온코크로스",
+      "current_streak": 2,
+      "max_streak": 2,
+      "sector": "제약바이오관련주",
+      "theme": "의료AI관련주",
       "market_cap": 60000000000
     },
     {
-      "name": "아이빔테크놀로지",
+      "name": "마크로젠",
+      "current_streak": 2,
+      "max_streak": 2,
+      "sector": "제약바이오관련주",
+      "theme": "제약바이오관련주",
+      "market_cap": 230000000000
+    },
+    {
+      "name": "네오오토",
       "current_streak": 1,
       "max_streak": 2,
-      "sector": "의료기기관련주",
-      "theme": "의료기기관련주",
-      "market_cap": 30000000000
+      "sector": "자동차부품관련주",
+      "theme": "로봇관련주",
+      "market_cap": 200000000000
+    },
+    {
+      "name": "하이젠알앤엠",
+      "current_streak": 1,
+      "max_streak": 2,
+      "sector": "기계관련주",
+      "theme": "로봇관련주",
+      "market_cap": 960000000000
     },
     {
       "name": "본느",
@@ -4321,6 +4338,30 @@
       "sector": "운송관련주",
       "theme": "개별 등락",
       "market_cap": 330000000000
+    },
+    {
+      "name": "주연테크",
+      "current_streak": 0,
+      "max_streak": 2,
+      "sector": "IT하드웨어관련주",
+      "theme": "개별 등락",
+      "market_cap": 10000000000
+    },
+    {
+      "name": "썸에이지",
+      "current_streak": 0,
+      "max_streak": 2,
+      "sector": "게임관련주",
+      "theme": "게임관련주",
+      "market_cap": 10000000000
+    },
+    {
+      "name": "손오공",
+      "current_streak": 0,
+      "max_streak": 2,
+      "sector": "레저용품관련주",
+      "theme": "개별 등락",
+      "market_cap": 20000000000
     }
   ],
   "recurring_stocks": [
@@ -5194,11 +5235,11 @@
     }
   ],
   "market_cap_distribution": {
-    "1천억 미만": 1244,
-    "5천억~1조": 255,
-    "1조 이상": 288,
-    "1천억~5천억": 1091
+    "1천억 미만": 1254,
+    "5천억~1조": 258,
+    "1조 이상": 290,
+    "1천억~5천억": 1105
   },
-  "latest_date": "20261221",
-  "total_posts_ingested": 96
+  "latest_date": "20261222",
+  "total_posts_ingested": 97
 }
